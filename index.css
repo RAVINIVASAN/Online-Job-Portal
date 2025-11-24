@@ -1,0 +1,59 @@
+/* Container for the search input and user cards */
+.search-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Search input field */
+.search-wrapper input {
+  font-size: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Container for user cards */
+.user-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Individual card styling */
+.card {
+  border: 1px solid #e10e0e;
+  background-color: #ffffff;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header inside the card */
+.card > .header {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+/* Body text inside the card */
+.card > .body {
+  font-size: 0.8rem;
+  color: #0c64b2;
+}
+
+/* Hidden cards (for search filtering) */
+.hide {
+  display: none;
+}

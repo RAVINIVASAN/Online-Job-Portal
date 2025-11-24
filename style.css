@@ -1,0 +1,209 @@
+/* Basic Reset & Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+/* Visually hidden class for labels */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+
+/* Header (Simplified) */
+header {
+    background-color: #fff;
+    padding: 15px 30px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: center; /* Or align logo left, etc. */
+}
+header h1 {
+    margin: 0;
+    color: #003399; /* Indeed-like blue */
+}
+
+/* Indeed-like Search Area */
+.search-area-indeed {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+.indeed-form {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    gap: 15px;
+    justify-content: center;
+    align-items: center; /* Align items vertically */
+    max-width: 900px; /* Limit width of search form */
+    margin: 0 auto 15px auto; /* Center and add bottom margin */
+}
+.indeed-form .input-group {
+    flex-grow: 1; /* Allow input groups to grow */
+    min-width: 250px; /* Minimum width for inputs */
+}
+.indeed-form input[type="text"] {
+    width: 100%; /* Make inputs take full width of their group */
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+.find-jobs-btn {
+    padding: 12px 25px;
+    background-color: #003399; /* Indeed blue */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.find-jobs-btn:hover {
+    background-color: #002266; /* Darker blue */
+}
+
+/* Filters Area */
+.filters-area {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap; /* Allow filters to wrap */
+    max-width: 900px;
+    margin: 0 auto; /* Center filters */
+}
+.filters-area select {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f1f1f1; /* Light gray for filter buttons */
+    min-width: 150px; /* Ensure filters have some width */
+}
+
+
+/* Main Layout - Two Columns */
+.indeed-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    gap: 20px;
+}
+.job-listings-column {
+    flex: 1; /* Takes up available space, e.g., 60% */
+    /* min-width: 400px; */
+}
+.job-details-column {
+    flex: 1.5; /* Takes up more space, e.g., 40% */
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 20px;
+    height: fit-content; /* So it doesn't stretch full page height initially */
+    position: sticky; /* Make details pane sticky */
+    top: 20px; /* Adjust as needed based on your header/search area */
+}
+.job-listings-column h2, .job-details-column h2 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-top: 0;
+}
+
+/* Job Listing Card */
+.job-listing {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease-in-out;
+}
+.job-listing:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 3px solid #003399; /* Highlight on hover */
+}
+.job-listing h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #003399; /* Link-like color */
+    font-size: 1.2rem;
+}
+.job-listing .company {
+    font-weight: normal;
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 3px;
+}
+.job-listing .location {
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+.job-type-tag {
+    display: inline-block;
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+
+/* Job Details Specifics */
+.job-details-column .apply-button-detail {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #28a745; /* Green apply button */
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.job-details-column .apply-button-detail:hover {
+    background-color: #218838;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 30px;
+}
+#noJobsMessage {
+    text-align: center;
+    font-style: italic;
+    color: #777;
+    padding: 20px;
+}
+
+/* Responsive adjustments (very basic examples) */
+@media (max-width: 768px) {
+    .indeed-layout {
+        flex-direction: column;
+    }
+    .job-details-column {
+        position: static; /* Remove sticky positioning on small screens */
+        margin-top: 20px;
+    }
+    .indeed-form {
+        flex-direction: column;
+        align-items: stretch; /* Make inputs full width */
+    }
+    .indeed-form .input-group, .find-jobs-btn {
+        width: 100%;
+    }
+}

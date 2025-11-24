@@ -1,0 +1,211 @@
+<head>
+  <style>
+  /* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #003366;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+nav li:hover,
+nav li span {
+    color: #ffcc00;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem;
+    background-color: #e6f0ff;
+}
+
+.search-container input[type="text"] {
+    padding: 0.7rem;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-container button {
+    padding: 0.7rem 1.5rem;
+    background-color: #005cbf;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-container button:hover {
+    background-color: #004a99;
+}
+
+.post-resume {
+    background-color: white;
+    text-align: center;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.post-resume h2 {
+    margin-bottom: 1rem;
+}
+
+.post-resume button {
+    padding: 0.6rem 1.2rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.post-resume button:hover {
+    background-color: #218838;
+}
+
+.featured-jobs,
+.top-companies,
+.testimonials {
+    max-width: 1000px;
+    margin: 2rem auto;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.featured-jobs h2,
+.top-companies h2,
+.testimonials h2 {
+    margin-bottom: 1.5rem;
+}
+
+.featured-jobs ul {
+    list-style: none;
+}
+
+.featured-jobs li {
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.featured-jobs a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.featured-jobs a:hover {
+    text-decoration: underline;
+}
+
+.top-companies .companies-list {
+    display: flex;
+    gap: 1rem;
+}
+
+.company-card {
+    background-color: #f0f8ff;
+    padding: 1rem;
+    border-radius: 6px;
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.testimonials blockquote {
+    font-style: italic;
+    border-left: 4px solid #007bff;
+    padding-left: 1rem;
+    margin: 1rem 0;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+</style>
+</head>
+<body>
+  <header>
+      <div class="logo">codebind</div>
+      <nav>
+          <ul>
+              <li>Home</li>
+              <li>Company Reviews</li>
+              <li>Salary Guide</li>
+              <li><span>Sign In</span></li>
+              <li><span>Employers / Post Job</span></li>
+          </ul>
+      </nav>
+  </header>
+
+  <main>
+      <div class="search-container">
+          <input type="text" placeholder="Job title, keywords, or company">
+          <input type="text" placeholder="City, state, zip code, or 'remote'">
+          <button>Find Jobs</button>
+      </div>
+
+      <div class="post-resume">
+          <h2>Ready to apply?</h2>
+          <p>Upload your resume and get noticed by top employers.</p>
+          <button>Post Your Resume</button>
+      </div>
+
+      <section class="featured-jobs">
+          <h2>Featured Jobs</h2>
+          <ul>
+              <li>
+                  <h3>Software Engineer</h3>
+                  <p>Google - Mountain View, CA</p>
+                  <p><a href="#">Apply Now</a></p>
+              </li>
+              <li>
+                  <h3>Data Analyst</h3>
+                  <p>Facebook - Remote</p>
+                  <p><a href="#">Apply Now</a></p>
+              </li>
+          </ul>
+      </section>
+  </main>
+</body>

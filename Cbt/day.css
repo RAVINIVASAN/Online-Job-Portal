@@ -1,0 +1,30 @@
+footer {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    padding: 20px;
+    background-color: #fff;
+    border-top: 1px solid #ccc;
+  }
+  
+  .footer-links,
+  .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-bottom {
+    font-size: 13px;
+    color: #ef0909;
+  }
+  
+  footer a {
+    text-decoration: none;
+    color: #1a0dab;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }

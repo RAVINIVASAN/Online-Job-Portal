@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Application Form</title>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <form action="apply.php" method="POST" enctype="multipart/form-data">
+        <label for="name">Name: *</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email: *</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="mobile">Mobile: *</label><br>
+        <input type="text" id="mobile" name="mobile" required><br><br>
+
+        <label for="coverLetter">Cover Letter: *</label><br>
+        <textarea id="coverLetter" name="coverLetter" rows="5" cols="40" required></textarea><br><br>
+
+        <label for="resume">Upload Resume (PDF only, max 5MB): *</label><br>
+        <input type="file" id="resume" name="resume" accept="application/pdf" required><br><br>
+
+        <input type="submit" value="Submit Application">
+    </form>
+</body>
+</html>
